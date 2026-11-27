@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.tmp
+*.lock
+*.log
+.env
+.vscode/
+.idea/
+coverage/
+tmp/
+release/

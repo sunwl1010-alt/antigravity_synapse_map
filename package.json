@@ -1,0 +1,29 @@
+{
+  "name": "antigravity_synapse_map",
+  "version": "0.1.0",
+  "description": "Visual non-linear conversation workspace and branching map plugin for Google Antigravity.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/sunwl1010-alt/antigravity_synapse_map",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sunwl1010-alt/antigravity_synapse_map.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build-ui.mjs",
+    "check": "node scripts/build-ui.mjs --check && node --check server/mcp-server.mjs && node --check server/brain-locator.mjs && node --check server/transcript-parser.mjs && node --check server/body-reader.mjs && node --check server/graph-store.mjs && node --check scripts/hook-index.mjs && node --check scripts/build-ui.mjs && node --check scripts/install-local.mjs",
+    "test": "node --test test/*.test.mjs",
+    "smoke": "node --test test/mcp-smoke.test.mjs",
+    "install:local": "node scripts/install-local.mjs"
+  },
+  "keywords": [
+    "antigravity",
+    "mcp-app",
+    "plugin",
+    "conversation-map",
+    "visualization"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "synapse-map",
+  "displayName": "Synapse Map",
+  "version": "0.1.0",
+  "description": "Visual non-linear conversation workspace and branching map for exploring sessions, subagents, tool traces, and artifacts.",
+  "homepage": "https://github.com/sunwl1010-alt/antigravity_synapse_map",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sunwl1010-alt/antigravity_synapse_map.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the Synapse Map for this conversation",
+    "Show the subagent and turn topology of my current workspace",
+    "Search past conversations in this project and map related turns"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "canvas",
+    "session-map",
+    "conversations",
+    "visualization",
+    "graph",
+    "mcp-app"
+  ]
+}
